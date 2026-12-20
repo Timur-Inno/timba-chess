@@ -1,0 +1,2 @@
+Chess piece artwork: Cburnett set by Colin M. L. Burnett, mirrored in the Lichess lila project at public/piece/cburnett. Source: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett
+The artwork is available under CC BY-SA 3.0 (and other listed licenses). See https://creativecommons.org/licenses/by-sa/3.0/.
